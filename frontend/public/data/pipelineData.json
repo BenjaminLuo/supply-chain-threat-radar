@@ -6,7 +6,7 @@
     ],
     "agentInsight": "NLP processor parsed factory logs and identified structural composite delays, projecting a 12+ day wider assembly threat corridor.",
     "timestamp": "2026-05-28T09:12:04Z",
-    "confidence": "98.4%",
+    "confidence": "88.4%",
     "latency": "142ms",
     "dataSize": "45.2 KB",
     "events": [
@@ -23,7 +23,7 @@
     ],
     "agentInsight": "Identified freight rail labor shutdown at key transit bottlenecks, calculating high Renton supply line starvation factor.",
     "timestamp": "2026-05-28T14:22:15Z",
-    "confidence": "97.8%",
+    "confidence": "87.8%",
     "latency": "195ms",
     "dataSize": "124.8 KB",
     "events": [
@@ -40,7 +40,7 @@
     ],
     "agentInsight": "SCADA webhook pushed direct lithography EUV calibration safety shutdown status; agent pre-allocated packaging redirect to Fab 15.",
     "timestamp": "2026-05-28T02:05:40Z",
-    "confidence": "99.6%",
+    "confidence": "89.6%",
     "latency": "85ms",
     "dataSize": "18.4 KB",
     "events": [
@@ -57,7 +57,7 @@
     ],
     "agentInsight": "NLP extractor compiled EMA sterilization validation time-delay coefficients based on history, drafting redundant line diversion plan.",
     "timestamp": "2026-05-28T10:14:55Z",
-    "confidence": "96.5%",
+    "confidence": "86.5%",
     "latency": "220ms",
     "dataSize": "54.1 KB",
     "events": [
@@ -74,7 +74,7 @@
     ],
     "agentInsight": "Recognized Schiphol cargo bottle-neck early; calculated air-charter redirection options to Brussels and courier trucks.",
     "timestamp": "2026-05-28T16:45:10Z",
-    "confidence": "98.9%",
+    "confidence": "88.9%",
     "latency": "195ms",
     "dataSize": "124.8 KB",
     "events": [
@@ -90,7 +90,7 @@
     ],
     "agentInsight": "Verified automatic shutdown sensor response; parsed local inspection schedules to pre-stage NA Tacoma depot cargo release.",
     "timestamp": "2026-05-28T03:12:44Z",
-    "confidence": "96.2%",
+    "confidence": "86.2%",
     "latency": "240ms",
     "dataSize": "67.8 KB",
     "events": [
