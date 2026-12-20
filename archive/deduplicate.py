@@ -45,16 +45,16 @@ def deduplicate_file(file_path):
 
 def main():
     target_files = [
-        "/Users/epheriami/Downloads/Projects/aps1013v3/frontend/public/data/signals.json",
-        "/Users/epheriami/Downloads/Projects/aps1013v3/frontend/public/data/threatRegistry.json",
-        "/Users/epheriami/Downloads/Projects/aps1013v3/backend/data/signals.json",
-        "/Users/epheriami/Downloads/Projects/aps1013v3/backend/data/threatRegistry.json",
-        "/Users/epheriami/Downloads/Projects/aps1013/project/frontend/dist/data/signals.json",
-        "/Users/epheriami/Downloads/Projects/aps1013/project/frontend/dist/data/threatRegistry.json",
-        "/Users/epheriami/Downloads/Projects/aps1013/project/frontend/public/data/signals.json",
-        "/Users/epheriami/Downloads/Projects/aps1013/project/frontend/public/data/threatRegistry.json",
-        "/Users/epheriami/Downloads/Projects/aps1013/project/backend/data/signals.json",
-        "/Users/epheriami/Downloads/Projects/aps1013/project/backend/data/threatRegistry.json"
+        "~/Downloads/Projects/aps1013v3/frontend/public/data/signals.json",
+        "~/Downloads/Projects/aps1013v3/frontend/public/data/threatRegistry.json",
+        "~/Downloads/Projects/aps1013v3/backend/data/signals.json",
+        "~/Downloads/Projects/aps1013v3/backend/data/threatRegistry.json",
+        "~/Downloads/Projects/aps1013/project/frontend/dist/data/signals.json",
+        "~/Downloads/Projects/aps1013/project/frontend/dist/data/threatRegistry.json",
+        "~/Downloads/Projects/aps1013/project/frontend/public/data/signals.json",
+        "~/Downloads/Projects/aps1013/project/frontend/public/data/threatRegistry.json",
+        "~/Downloads/Projects/aps1013/project/backend/data/signals.json",
+        "~/Downloads/Projects/aps1013/project/backend/data/threatRegistry.json"
     ]
     
     for file_path in target_files:

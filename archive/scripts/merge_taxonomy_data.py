@@ -33,6 +33,6 @@ def process_file(filepath):
         print(f"No update needed: {filepath}")
 
 if __name__ == "__main__":
-    process_file("/Users/epheriami/Downloads/Projects/aps1013/projectv2/frontend/public/data/threatRegistry.json")
-    process_file("/Users/epheriami/Downloads/Projects/aps1013/projectv2/backend/data/threatRegistry.json")
-    process_file("/Users/epheriami/Downloads/Projects/aps1013/projectv2/backend/data/signals.json")
+    process_file("~/Downloads/Projects/aps1013/projectv2/frontend/public/data/threatRegistry.json")
+    process_file("~/Downloads/Projects/aps1013/projectv2/backend/data/threatRegistry.json")
+    process_file("~/Downloads/Projects/aps1013/projectv2/backend/data/signals.json")

@@ -10,7 +10,7 @@ import os
 import sys
 
 def validate_threat_schema():
-    signals_path = "/Users/epheriami/Downloads/Projects/aps1013/project/backend/data/signals.json"
+    signals_path = "~/Downloads/Projects/aps1013/project/backend/data/signals.json"
     
     if not os.path.exists(signals_path):
         print(f"[ERROR] Signals database not found at: {signals_path}")

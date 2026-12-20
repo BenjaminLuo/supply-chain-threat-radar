@@ -747,7 +747,7 @@ def run_batch_processor():
     df["EstimatedSeverity"] = severities
     
     # Save base CSV
-    output_dir = "/Users/epheriami/Downloads/Projects/aps1013/project/scripts"
+    output_dir = "~/Downloads/Projects/aps1013/project/scripts"
     os.makedirs(output_dir, exist_ok=True)
     csv_path = os.path.join(output_dir, "boeing_supply_chain_signals.csv")
     df.to_csv(csv_path, index=False)
@@ -757,15 +757,15 @@ def run_batch_processor():
     json_signals = generate_signals_json(df)
     
     # Save directly to live backend directory for dashboard ingestion!
-    live_signals_path = "/Users/epheriami/Downloads/Projects/aps1013/project/backend/data/signals.json"
+    live_signals_path = "~/Downloads/Projects/aps1013/project/backend/data/signals.json"
     with open(live_signals_path, "w", encoding="utf-8") as f:
         json.dump(json_signals, f, indent=2)
     print(f"[+] TRANSFORMATION COMPLETE: Saved {len(json_signals)} fully compliant threat records directly to portal database: {live_signals_path}")
 
     # Prepend and cluster new signals directly into the threat registry (active table database)
     registry_paths = [
-        "/Users/epheriami/Downloads/Projects/aps1013/project/backend/data/threatRegistry.json",
-        "/Users/epheriami/Downloads/Projects/aps1013/project/frontend/public/data/threatRegistry.json"
+        "~/Downloads/Projects/aps1013/project/backend/data/threatRegistry.json",
+        "~/Downloads/Projects/aps1013/project/frontend/public/data/threatRegistry.json"
     ]
     
     for registry_path in registry_paths:

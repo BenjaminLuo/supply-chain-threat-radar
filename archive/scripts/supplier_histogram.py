@@ -8,7 +8,7 @@ def main():
     file_path = 'supplier-list.csv'
     if not os.path.exists(file_path):
         # Fallback absolute path
-        file_path = '/Users/epheriami/Downloads/Projects/aps1013/project/scripts/supplier-list.csv'
+        file_path = '~/Downloads/Projects/aps1013/project/scripts/supplier-list.csv'
 
     print(f"Reading data from: {file_path}")
     df = pd.read_csv(file_path)

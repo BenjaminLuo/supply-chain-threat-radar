@@ -1093,13 +1093,13 @@ threats = [
 ]
 
 # Write out to frontend/src/data/threatRegistry.json and backend/data/threatRegistry.json
-data_dir = "/Users/epheriami/Downloads/Projects/aps1013/project/frontend/src/data"
+data_dir = "~/Downloads/Projects/aps1013/project/frontend/src/data"
 os.makedirs(data_dir, exist_ok=True)
 registry_path = os.path.join(data_dir, "threatRegistry.json")
 with open(registry_path, "w", encoding="utf-8") as f:
     json.dump(threats, f, indent=2)
 
-backend_dir = "/Users/epheriami/Downloads/Projects/aps1013/project/backend/data"
+backend_dir = "~/Downloads/Projects/aps1013/project/backend/data"
 os.makedirs(backend_dir, exist_ok=True)
 backend_path = os.path.join(backend_dir, "threatRegistry.json")
 with open(backend_path, "w", encoding="utf-8") as f:
